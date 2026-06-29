@@ -1,0 +1,160 @@
+:root{
+  --bg:#0b1220;
+  --card:#121a2b;
+  --text:#e8eefc;
+  --muted:#9fb0d0;
+  --primary:#4f8cff;
+  --danger:#ff4d4d;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background: radial-gradient(1200px 600px at 10% 0%, #142044 0%, var(--bg) 55%);
+  color:var(--text);
+}
+
+.authWrap{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.authCard{
+  width: 420px;
+  max-width: 100%;
+  background: rgba(18,26,43,0.9);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.authCard h1{
+  margin:0 0 14px;
+  font-size: 20px;
+}
+
+.authTabs{
+  display:flex;
+  gap:8px;
+  margin-bottom: 12px;
+}
+
+.authTabs button{
+  flex:1;
+  padding:10px 12px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: var(--text);
+  border-radius: 10px;
+  cursor:pointer;
+}
+
+.authTabs button.active{
+  border-color: rgba(79,140,255,0.8);
+  background: rgba(79,140,255,0.15);
+}
+
+.authForm{ display:flex; flex-direction:column; gap:10px; }
+
+.authForm input{
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(0,0,0,0.18);
+  color: var(--text);
+  outline:none;
+}
+
+.authForm button{
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor:pointer;
+}
+
+.authForm button:disabled{ opacity: 0.7; cursor: not-allowed; }
+
+.authError{ color:#ffd1d1; margin: 0; }
+
+.oauthRow{ display:flex; flex-direction:column; gap:10px; margin-top: 14px; }
+
+.oauthRow button{
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(0,0,0,0.18);
+  color: var(--text);
+  cursor:pointer;
+}
+
+.dashWrap{ max-width: 980px; margin:0 auto; padding: 16px; }
+
+.dashHeader{ display:flex; align-items:center; justify-content: space-between; margin-bottom: 12px; }
+
+.userChip{ display:flex; gap:12px; align-items:center; }
+.avatar{ width:42px; height:42px; border-radius: 999px; object-fit: cover; background:#0d1730; }
+.avatar.small{ width:28px; height:28px; }
+
+.userName{ font-weight:700; }
+.userSub{ color:var(--muted); font-size: 12px; }
+
+.composer{ background: rgba(18,26,43,0.9); border:1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 14px; margin-bottom: 12px; }
+.composerForm{ display:flex; flex-direction:column; gap:10px; }
+.composerForm textarea{
+  width:100%;
+  min-height: 90px;
+  resize: vertical;
+  background: rgba(0,0,0,0.18);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 12px;
+  padding: 12px;
+  outline:none;
+}
+.composerForm button{ padding: 10px 14px; border-radius: 10px; border:none; background: var(--primary); color:#fff; cursor:pointer; width: fit-content; }
+
+.feed{ display:flex; flex-direction:column; gap:12px; }
+
+.postCard{ background: rgba(18,26,43,0.9); border:1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 14px; }
+
+.postTop{ display:flex; align-items:flex-start; gap:12px; }
+.postAuthor{ font-weight:700; }
+.postMeta{ color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+.linkBtn{
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.14);
+  color: var(--text);
+  cursor:pointer;
+  margin-left: 8px;
+}
+.linkBtn.danger{ border-color: rgba(255,77,77,0.6); color: #ffd1d1; }
+
+.postBody p{ margin: 12px 0; white-space: pre-wrap; }
+.postBody textarea{ width:100%; min-height: 80px; resize: vertical; background: rgba(0,0,0,0.18); color:var(--text); border:1px solid rgba(255,255,255,0.14); border-radius:12px; padding:12px; }
+
+.postActions{ display:flex; gap:10px; margin-top: 8px; flex-wrap: wrap; }
+.postActions button{ padding: 9px 12px; border-radius: 10px; border:1px solid rgba(255,255,255,0.14); background: rgba(0,0,0,0.18); color:var(--text); cursor:pointer; }
+.postActions button:disabled{ opacity:0.7; cursor:not-allowed; }
+
+.commentBox{ margin-top: 12px; }
+.commentComposer{ display:flex; gap:10px; }
+.commentComposer input{ flex:1; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); background: rgba(0,0,0,0.18); color: var(--text); outline:none; }
+.commentComposer button{ padding: 10px 14px; border-radius: 10px; border:none; background: rgba(79,140,255,0.2); color: var(--text); cursor:pointer; border: 1px solid rgba(79,140,255,0.6); }
+
+.comments{ margin-top: 12px; display:flex; flex-direction:column; gap:10px; }
+.comment{ display:flex; gap:10px; align-items:flex-start; }
+.commentAuthor{ font-weight:700; font-size: 13px; }
+.commentText{ color: var(--text); white-space: pre-wrap; }
+.muted{ color: var(--muted); }
+
